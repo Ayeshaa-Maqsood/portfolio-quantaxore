@@ -1,37 +1,51 @@
-export const companyData = {
-  name: "QuantaXore",
-  shortName: "QX",
-  badge: "Hybrid Group • Digital • AI • Automation • SaaS",
-  tagline: "Digital work, considered.",
-  subheadline: "We architect intelligent systems, custom web platforms, automated workflows, and high-impact digital experiences for forward-thinking enterprises.",
-  positioning: "Not primarily a traditional website company. Web architecture is one capability inside our broader technology ecosystem.",
-  status: {
-    label: "Accepting Cohort Q4 / Early 2027",
-    active: true,
-    speed: "2-3 Week Typical Delivery"
-  },
-  stats: [
-    { label: "Delivery Model", value: "Problem-First", helper: "Diagnose before coding" },
-    { label: "Turnaround", value: "Fast & Focused", helper: "Agile sprints, zero bloat" },
-    { label: "Client Assurance", value: "10-30 Days", helper: "Complimentary post-launch support" },
-    { label: "Core Vectors", value: "4 Pillars", helper: "Web, AI, Systems, SaaS" },
-  ],
-  contacts: {
-    whatsapp: "+923000000000", // Placeholder for user's direct WhatsApp
-    email: "contact@quantaxore.com",
-    telegram: "@quantaxore",
-    location: "Global Remote / Pakistan"
-  },
-  vision: {
-    present: "Architecting bespoke digital experiences, business automation pipelines, and custom software systems.",
-    futureRoadmap: [
-      { domain: "Digital & Web Systems", status: "Active Now", desc: "High-conversion web platforms, portals, and API infrastructures." },
-      { domain: "AI & Workflow Automation", status: "Active Now", desc: "LLM agents, WhatsApp business workflows, and operational automation." },
-      { domain: "SaaS Product Prototyping", status: "Active Now", desc: "Rapid MVP engineering and browser applications with business logic." },
-      { domain: "Autonomous AI Research", status: "Future Frontier", desc: "Specialized cognitive agents and deep neural workflows." },
-      { domain: "Robotics & Advanced Engineering", status: "Future Frontier", desc: "Hardware-software integration and intelligent systems." },
-      { domain: "Aerospace / Spacecraft Systems", status: "Long-Term Vision", desc: "Next-generation telemetry and autonomous computational architectures." },
-    ]
-  }
+export const company = {
+  name: 'QuantaXore',
+  tagline: 'Software, web & AI studio',
+  intro:
+    'QuantaXore is a software studio that designs and engineers websites, applications, AI automation and business systems. We work with founders and growing companies who need something built properly the first time.',
+  email: 'contact@quantaxore.com',
+  whatsapp: '923159083371',
+  phone: '+92 315 9083371',
+  location: 'Remote worldwide · Based in Pakistan',
+  year: new Date().getFullYear(),
 };
 
+export const navLinks = [
+  { id: 'about', label: 'About' },
+  { id: 'services', label: 'Services' },
+  { id: 'work', label: 'Work' },
+  { id: 'why', label: 'Why us' },
+];
+
+export const rotatingWords = ['Innovate.', 'Develop.', 'Transform.'];
+
+export const aboutFacts = [
+  { value: '2–3 wk', label: 'Typical delivery for a focused build' },
+  { value: '10–30 days', label: 'Post-launch support, included' },
+  { value: '3', label: 'Live products across two countries' },
+];
+
+export const principles = [
+  {
+    title: 'Problem first, code second',
+    text: 'We find the real bottleneck before we recommend any technology, so you pay for outcomes rather than features nobody uses.',
+  },
+  {
+    title: 'Senior craft at every layer',
+    text: 'Interface, engineering and infrastructure get the same attention. Every screen is responsive, accessible and fast by default.',
+  },
+  {
+    title: 'Short, honest timelines',
+    text: 'Clear scope, weekly milestones and working builds you can click through early. No black-box months.',
+  },
+  {
+    title: 'Built to grow with you',
+    text: 'Clean, modular code and documented handover, so the next feature is cheaper than the last one.',
+  },
+  {
+    title: 'We stay after launch',
+    text: 'Every project includes post-launch support for fixes, tuning and the small changes real users always reveal.',
+  },
+];
+
+export const processSteps = ['Understand', 'Define', 'Build', 'Validate', 'Launch', 'Support'];
